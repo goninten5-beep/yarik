@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Галерея товаров</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Навигация -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">ShopGallery</div>
+      <ul class="nav-links">
+        <li><a href="#" class="active" data-page="home">Главная</a></li>
+        <li><a href="#" data-page="gallery">Галерея</a></li>
+        <li><a href="#" data-page="about">О проекте</a></li>
+        <li><a href="#" data-page="contact">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Главная -->
+    <section id="home" class="page active">
+      <div class="galleryContainer">
+        <h1>Фильтруемая галерея товаров</h1>
+        <p>Интерактивная галерея с фильтрацией, модальным окном и эффектами.</p>
+        <button class="main-btn" onclick="showPage('gallery')">Открыть галерею</button>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="page">
+      <div class="galleryContainer">
+        <div class="items">
+          <ul>
+            <li><button class="item active" data-filter="all">Все</button></li>
+            <li><button class="item" data-filter="bag">Сумки</button></li>
+            <li><button class="item" data-filter="glass">Очки</button></li>
+            <li><button class="item" data-filter="shoe">Обувь</button></li>
+            <li><button class="item" data-filter="laptop">Ноутбуки</button></li>
+            <li><button class="item" data-filter="mobile">Телефоны</button></li>
+            <li><button class="item" data-filter="watch">Часы</button></li>
+          </ul>
+        </div>
+
+        <div class="imageBox" id="imageBox">
+          <!-- 18 изображений -->
+          <div class="image bag"><img src="images/bag-1.jpg" alt="Сумка"></div>
+          <div class="image mobile"><img src="images/mobile-1.jpg" alt="Телефон 1"></div>
+          <div class="image glass"><img src="images/glass-1.jpg" alt="Очки"></div>
+          <div class="image shoe"><img src="images/shoe-1.jpg" alt="Обувь 1"></div>
+          <div class="image laptop"><img src="images/laptop-1.jpg" alt="Ноутбук 1"></div>
+          <div class="image watch"><img src="images/watch-1.jpg" alt="Часы 1"></div>
+
+          <div class="image bag"><img src="images/bag-2.jpg" alt="Сумка 2"></div>
+          <div class="image mobile"><img src="images/mobile-2.jpg" alt="Телефон 2"></div>
+          <div class="image glass"><img src="images/glass-2.jpg" alt="Очки 2"></div>
+          <div class="image shoe"><img src="images/shoe-2.jpg" alt="Обувь 2"></div>
+          <div class="image laptop"><img src="images/laptop-2.jpg" alt="Ноутбук 2"></div>
+          <div class="image watch"><img src="images/watch-2.jpg" alt="Часы 2"></div>
+
+          <div class="image bag"><img src="images/bag-3.jpg" alt="Сумка 3"></div>
+          <div class="image mobile"><img src="images/mobile-3.jpg" alt="Телефон 3"></div>
+          <div class="image glass"><img src="images/glass-3.jpg" alt="Очки 3"></div>
+          <div class="image shoe"><img src="images/shoe-3.jpg" alt="Обувь 3"></div>
+          <div class="image laptop"><img src="images/laptop-3.jpg" alt="Ноутбук 3"></div>
+          <div class="image watch"><img src="images/watch-3.jpg" alt="Часы 3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О проекте -->
+    <section id="about" class="page">
+      <div class="galleryContainer">
+        <h1>О проекте</h1>
+        <p>Современная SPA-галерея с фильтрацией и модальным просмотром.</p>
+        <ul class="features">
+          <li>Семантическая разметка HTML5</li>
+          <li>CSS Grid/Flexbox + анимации</li>
+          <li>JavaScript: фильтры, модалка, SPA</li>
+          <li>Адаптивность и валидность</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="page">
+      <div class="galleryContainer">
+        <h1>Обратная связь</h1>
+        <form id="contact-form">
+          <input type="text" placeholder="Ваше имя" required />
+          <input type="email" placeholder="Email" required />
+          <textarea placeholder="Сообщение" required></textarea>
+          <button type="submit">Отправить</button>
+          <p class="form-message"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Модальное окно -->
+  <div class="previewContainer" id="previewContainer">
+    <div class="previewModal">
+      <div class="header">
+        <h2>Превью изображения</h2>
+        <div class="closeIcon"><i class="fa-solid fa-xmark"></i></div>
+      </div>
+      <div class="body">
+        <img src="" class="previewImg" alt="Превью">
+      </div>
+    </div>
+  </div>
+
+  <!-- Футер -->
+  <footer>
+    <p>&copy; 2025 ShopGallery. Все права защищены.</p>
+    <div class="social">
+      <a href="#" title="VK"><i class="fab fa-vk"></i></a>
+      <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+      <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+    </div>
+  </footer>
+  <!-- Футер -->
+  <footer>...</footer>
+
+  <!-- ПОДКЛЮЧЕНИЕ JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+  <script>
+// === ВСТРОЕННЫЙ script.js ===
+document.addEventListener("DOMContentLoaded", function () {
+  const navLinks = document.querySelectorAll(".nav-links a");
+  const pages = document.querySelectorAll(".page");
+  const filterBtns = document.querySelectorAll(".item");
+  const galleryItems = document.querySelectorAll(".imageBox .image");
+  const previewContainer = document.getElementById("previewContainer");
+  const previewImg = document.querySelector(".previewImg");
+  const closeIcon = document.querySelector(".closeIcon");
+  const contactForm = document.getElementById("contact-form");
+  const formMessage = contactForm.querySelector(".form-message");
+
+  // === SPA НАВИГАЦИЯ ===
+  window.showPage = function(pageId) {
+    pages.forEach(page => page.classList.remove("active"));
+    document.getElementById(pageId).classList.add("active");
+
+    navLinks.forEach(link => link.classList.remove("active"));
+    const activeLink = Array.from(navLinks).find(link => link.dataset.page === pageId);
+    if (activeLink) activeLink.classList.add("active");
+  };
+
+  navLinks.forEach(link => {
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      const page = link.dataset.page;
+      showPage(page);
+    });
+  });
+
+  // === ФИЛЬТРАЦИЯ === //
+  filterBtns.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const filter = btn.dataset.filter;
+      filterBtns.forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      galleryItems.forEach(item => {
+        const category = [...item.classList].find(cls => cls !== "image" && cls !== "show" && cls !== "hide");
+        if (filter === "all" || category === filter) {
+          item.classList.remove("hide");
+          item.classList.add("show");
+        } else {
+          item.classList.remove("show");
+          item.classList.add("hide");
+        }
+      });
+    });
+  });
+
+  // === МОДАЛКА === //
+  galleryItems.forEach(item => {
+    item.addEventListener("click", () => {
+      previewImg.src = item.querySelector("img").src;
+      previewContainer.classList.add("active");
+    });
+  });
+
+  closeIcon.addEventListener("click", () => {
+    previewContainer.classList.remove("active");
+  });
+
+  previewContainer.addEventListener("click", (e) => {
+    if (e.target === previewContainer) {
+      previewContainer.classList.remove("active");
+    }
+  });
+
+  // === ФОРМА === //
+  contactForm.addEventListener("submit", function (e) {
+    e.preventDefault();
+    const inputs = this.querySelectorAll("input, textarea");
+    let valid = true;
+    inputs.forEach(input => {
+      if (!input.value.trim()) {
+        input.style.borderColor = "#e74c3c";
+        valid = false;
+      } else {
+        input.style.borderColor = "#444";
+      }
+    });
+    if (valid) {
+      formMessage.textContent = "Сообщение отправлено!";
+      formMessage.style.color = "#27ae60";
+      this.reset();
+    } else {
+      formMessage.textContent = "Заполните все поля!";
+      formMessage.style.color = "#e74c3c";
+    }
+    setTimeout(() => formMessage.textContent = "", 3000);
+  });
+  
+  galleryItems.forEach(item => item.classList.add("show"));
+});
+</script>
+</body>
+</html>
